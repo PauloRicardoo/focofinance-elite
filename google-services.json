@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "569137243778",
+    "project_id": "focofinance-1351b",
+    "storage_bucket": "focofinance-1351b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569137243778:android:8a23114c93c0c3ae81369b",
+        "android_client_info": {
+          "package_name": "com.seuprojeto.finance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569137243778-dvki6lecke43qk4tv7dr4r0r7es15soj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.seuprojeto.finance",
+            "certificate_hash": "0af44536d1d3eb96b341c019bf55974d45178dda"
+          }
+        },
+        {
+          "client_id": "569137243778-lupao3f9n9ubv7eqqhcclbfjrflc1hq2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKg-HOAl_YloF8_aZf4GOhXjdbCnghgXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569137243778-lupao3f9n9ubv7eqqhcclbfjrflc1hq2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

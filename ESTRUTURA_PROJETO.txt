@@ -1,0 +1,214 @@
+================================================
+MAPA DA ESTRUTURA - PROJETO FOCOFINANCE
+Gerado em: 01/07/2026, 20:42:29
+================================================
+
+├── img
+│   └── backgrounds
+├── src
+│   ├── components
+│   │   ├── couple
+│   │   │   ├── CoupleExportPDF.tsx
+│   │   │   └── PaymentHistoryModal.tsx
+│   │   ├── gamification
+│   │   │   └── LevelUpModal.tsx
+│   │   ├── layout
+│   │   │   ├── AppBackground.tsx
+│   │   │   ├── AppLayout.tsx
+│   │   │   ├── BottomNav.tsx
+│   │   │   ├── GlobalFAB.tsx
+│   │   │   ├── HeaderUser.tsx
+│   │   │   └── PullToRefresh.tsx
+│   │   ├── promotions
+│   │   │   └── PromotionsCarousel.tsx
+│   │   ├── ui
+│   │   │   ├── accordion.tsx
+│   │   │   ├── alert-dialog.tsx
+│   │   │   ├── alert.tsx
+│   │   │   ├── aspect-ratio.tsx
+│   │   │   ├── avatar.tsx
+│   │   │   ├── badge.tsx
+│   │   │   ├── breadcrumb.tsx
+│   │   │   ├── button.tsx
+│   │   │   ├── calendar.tsx
+│   │   │   ├── card.tsx
+│   │   │   ├── carousel.tsx
+│   │   │   ├── chart.tsx
+│   │   │   ├── checkbox.tsx
+│   │   │   ├── collapsible.tsx
+│   │   │   ├── command.tsx
+│   │   │   ├── context-menu.tsx
+│   │   │   ├── dialog.tsx
+│   │   │   ├── drawer.tsx
+│   │   │   ├── dropdown-menu.tsx
+│   │   │   ├── form.tsx
+│   │   │   ├── hover-card.tsx
+│   │   │   ├── input-otp.tsx
+│   │   │   ├── input.tsx
+│   │   │   ├── label.tsx
+│   │   │   ├── menubar.tsx
+│   │   │   ├── modal.tsx
+│   │   │   ├── navigation-menu.tsx
+│   │   │   ├── pagination.tsx
+│   │   │   ├── popover.tsx
+│   │   │   ├── progress.tsx
+│   │   │   ├── radio-group.tsx
+│   │   │   ├── resizable.tsx
+│   │   │   ├── scroll-area.tsx
+│   │   │   ├── select.tsx
+│   │   │   ├── separator.tsx
+│   │   │   ├── sheet.tsx
+│   │   │   ├── sidebar.tsx
+│   │   │   ├── skeleton.tsx
+│   │   │   ├── slider.tsx
+│   │   │   ├── sonner.tsx
+│   │   │   ├── switch.tsx
+│   │   │   ├── table.tsx
+│   │   │   ├── tabs.tsx
+│   │   │   ├── textarea.tsx
+│   │   │   ├── toast.tsx
+│   │   │   ├── toaster.tsx
+│   │   │   ├── toggle-group.tsx
+│   │   │   ├── toggle.tsx
+│   │   │   ├── tooltip.tsx
+│   │   │   └── use-toast.ts
+│   │   ├── AvatarUpload.tsx
+│   │   ├── AvatarWithOverlay.tsx
+│   │   ├── CoupleModeSettings.tsx
+│   │   ├── ExportPDF.tsx
+│   │   ├── HelpTooltip.tsx
+│   │   ├── NavLink.tsx
+│   │   ├── Onboarding.tsx
+│   │   ├── SalaryWarning.tsx
+│   │   ├── SearchFilter.tsx
+│   │   └── ThemeInitializer.tsx
+│   ├── core
+│   │   ├── config
+│   │   │   └── xp.ts
+│   │   ├── constants
+│   │   │   ├── achievements.ts
+│   │   │   └── themes.ts
+│   │   ├── logic
+│   │   ├── notifications
+│   │   │   ├── messages
+│   │   │   │   ├── cofrinhos.ts
+│   │   │   │   ├── datasComemorativas.ts
+│   │   │   │   ├── dividas.ts
+│   │   │   │   ├── gastosForaPadrao.ts
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── metas.ts
+│   │   │   │   ├── promocoes.ts
+│   │   │   │   └── resumoMensal.ts
+│   │   │   ├── messageBank.ts
+│   │   │   ├── NotificationEngine.ts
+│   │   │   └── types.ts
+│   │   ├── services
+│   │   │   └── firebase.ts
+│   │   ├── store
+│   │   │   ├── slices
+│   │   │   │   ├── financeSlice.ts
+│   │   │   │   └── userSlice.ts
+│   │   │   ├── useFinanceStore.ts
+│   │   │   └── useSavingsStore.ts
+│   │   ├── types
+│   │   │   ├── finance.ts
+│   │   │   └── savings.ts
+│   │   └── utils
+│   │       ├── helpers.ts
+│   │       └── ocrParser.ts
+│   ├── data
+│   │   ├── holidays-2026.json
+│   │   └── holidaysData.ts
+│   ├── features
+│   │   ├── achievements
+│   │   │   └── AchievementsPage.tsx
+│   │   ├── calendar
+│   │   │   └── CalendarPage.tsx
+│   │   ├── couple
+│   │   │   ├── components
+│   │   │   │   ├── CoupleBalanceCard.tsx
+│   │   │   │   ├── CoupleGoals.tsx
+│   │   │   │   ├── CoupleHeader.tsx
+│   │   │   │   ├── CoupleLists.tsx
+│   │   │   │   ├── CouplePaymentActionModal.tsx
+│   │   │   │   ├── CoupleSettingsModal.tsx
+│   │   │   │   └── CoupleSettlementModal.tsx
+│   │   │   ├── hooks
+│   │   │   │   ├── calculateDebtStatus.ts
+│   │   │   │   ├── useCoupleNotifications.ts
+│   │   │   │   └── useCoupleUi.ts
+│   │   │   ├── store
+│   │   │   │   └── useCoupleStore.ts
+│   │   │   ├── CouplePage.tsx
+│   │   │   └── types.ts
+│   │   ├── debts
+│   │   │   └── DebtsPage.tsx
+│   │   ├── finance
+│   │   │   └── components
+│   │   │       └── ReceiptScannerModal.tsx
+│   │   ├── fixed-expenses
+│   │   │   └── FixedExpensesPage.tsx
+│   │   ├── home
+│   │   │   └── HomePage.tsx
+│   │   ├── income
+│   │   │   └── IncomePage.tsx
+│   │   ├── notes
+│   │   │   ├── components
+│   │   │   │   └── NewNoteModal.tsx
+│   │   │   └── store
+│   │   │       └── useNoteStore.ts
+│   │   ├── Promotions
+│   │   │   └── PromotionsPage.tsx
+│   │   ├── reports
+│   │   │   └── ReportsPage.tsx
+│   │   ├── savings
+│   │   │   └── SavingsPage.tsx
+│   │   ├── settings
+│   │   │   ├── components
+│   │   │   │   ├── modals
+│   │   │   │   │   └── DonateModal.tsx
+│   │   │   │   └── ExcelImportModal.tsx
+│   │   │   └── SettingsPage.tsx
+│   │   ├── tasks
+│   │   │   ├── components
+│   │   │   │   └── NewTaskModal.tsx
+│   │   │   └── store
+│   │   │       └── useTaskStore.ts
+│   │   └── yearly-overview
+│   │       └── YearlyOverviewPage.tsx
+│   ├── hooks
+│   │   ├── use-mobile.tsx
+│   │   ├── use-toast.ts
+│   │   ├── useAchievementEngine.ts
+│   │   ├── useAutoSeed.ts
+│   │   ├── useAvatar.ts
+│   │   ├── useBackupService.ts
+│   │   └── useNotificationEngine.ts
+│   ├── lib
+│   │   ├── indexedDB.ts
+│   │   ├── seedData.ts
+│   │   ├── sounds.ts
+│   │   └── utils.ts
+│   ├── pages
+│   │   ├── Index.tsx
+│   │   ├── NotesPage.tsx
+│   │   ├── NotFound.tsx
+│   │   └── TasksPage.tsx
+│   ├── themes
+│   │   └── themeBackgrounds.ts
+│   ├── App.css
+│   ├── App.tsx
+│   ├── index.css
+│   ├── main.tsx
+│   └── vite-env.d.ts
+├── capacitor.config.ts
+├── components.json
+├── eslint.config.js
+├── google-services.json
+├── package.json
+├── postcss.config.js
+├── tailwind.config.ts
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "569137243778",
+    "project_id": "focofinance-1351b",
+    "storage_bucket": "focofinance-1351b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569137243778:android:8a23114c93c0c3ae81369b",
+        "android_client_info": {
+          "package_name": "com.seuprojeto.finance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKg-HOAl_YloF8_aZf4GOhXjdbCnghgXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
